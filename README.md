@@ -41,7 +41,7 @@ sales-dashboard/
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/tu-usuario/sales-dashboard.git
+git clone https://github.com/facuizcoo/sales-dashboard.git
 cd sales-dashboard
 
 # 2. Instalar dependencias
@@ -63,6 +63,6 @@ python 02_eda_insights.py   # genera outputs/charts/*.png
 
 ---
 
-**Autor:** [Tu nombre]  
-**LinkedIn:** [Tu perfil]  
+**Autor:** Facundo Izco
+**LinkedIn:** (https://www.linkedin.com/in/facundo-izco-147115251/) 
 **Dataset:** Kaggle — Sample Superstore (público)
